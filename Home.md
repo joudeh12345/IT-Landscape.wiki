@@ -13,3 +13,24 @@ Een Dockerfile is een tekstbestand waarin de instructies worden gespecificeerd o
 
 ## Docker Hub
 Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en gedeeld. Het biedt een centrale locatie voor het vinden, delen en opslaan van Docker-images.
+
+# Basiscommando's
+
+Start een nieuwe container vanuit een image:
+`docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
+voorbeeld: `docker run hello-world`
+
+docker build
+Bouwt een Docker-image vanuit een Dockerfile:
+
+
+`docker build [OPTIONS] PATH | URL | -`
+voorbeeld: `docker build -t my-image .`
+
+
+`docker ps`
+Geeft een lijst van actieve containers:
+
+`docker images`
+Geeft een lijst van alle lokaal beschikbare Docker-images:
+
