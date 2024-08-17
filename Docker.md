@@ -34,14 +34,12 @@ Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en
 6. Voltooi de installatie en voer je wachtwoord in als daarom wordt gevraagd.
 
 ### Docker installeren op Linux
-Voeg de Docker-repository toe:
-bash
-Code kopiëren
-curl -fsSL https://get.docker.com | sh
-Controleer de installatie:
-bash
-Code kopiëren
-docker --version
+1. Ga naar de link voor [Linux](https://docs.docker.com/desktop/install/linux-install/)
+2. En volg de stappen die van toepassing zijn op jouw Linux-distributie.
+
+### Bronnen voor hulp 
+https://docs.docker.com/
+
 
 
 ## Basiscommando's
