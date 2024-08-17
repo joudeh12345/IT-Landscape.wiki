@@ -16,7 +16,7 @@ Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en
 
 ## Installatie-instructies voor verschillende besturingssystemen 
 ### Docker installeren op Windows
-1.  Volg de link naar [Docker voor windows](https://docs.docker.com/desktop/install/windows-install/)
+1.  Download de installer van Docker Desktop voor [Windows](https://docs.docker.com/desktop/install/windows-install/)
 2.  Een installeer de installer van Docker Desktop.
 3.  Dubbelklik op Docker Desktop Installer.exe om de installatie te starten 
 4.  Volg de instructies van de installatiewizard en autoriseer de installatie indien nodig.
@@ -26,9 +26,12 @@ Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en
 
 
 ### Docker installeren op macOS
-Download Docker Desktop van Docker Hub.
-Installeer door het Docker-pictogram naar de applicatiemap te slepen.
-Start Docker vanuit de applicatiemap.
+1. Download de installer van Docker Desktop voor [macOS](https://docs.docker.com/desktop/install/mac-install/)
+2. Dubbelklik op Docker.dmg en sleep het Docker-pictogram naar de map "Applications".
+3. Start Docker door dubbel te klikken op Docker.app in de map "Applications".
+4. Accepteer de Docker Subscription Service Agreement om door te gaan.
+5. Kies welke instellingen: Aanbevolen instellingen of Geavanceerde instellingen
+6. Voltooi de installatie en voer je wachtwoord in als daarom wordt gevraagd.
 
 ### Docker installeren op Linux
 Voeg de Docker-repository toe:
