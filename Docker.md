@@ -16,7 +16,7 @@ Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en
 
 ## Installatie-instructies voor verschillende besturingssystemen 
 ### Docker installeren op Windows
-Download Docker Desktop van Docker Hub.
+Download Docker Desktop van https://www.docker.com/101-tutorial/
 Installeer het gedownloade bestand.
 Start Docker Desktop vanuit het startmenu.
 
