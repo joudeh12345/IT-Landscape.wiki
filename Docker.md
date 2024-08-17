@@ -14,7 +14,7 @@ Is een tekstbestand waarin de instructies worden gespecificeerd om een Docker-im
 ###  Docker Hub
 Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en gedeeld. Het biedt een centrale locatie voor het vinden, delen en opslaan van Docker-images.
 
-## Installatie-instructies voor verschillende besturingssystemen 
+## Installatie-instructies 
 ### Docker installeren op Windows
 1.  Download de Docker Desktop installer voor [Windows](https://docs.docker.com/desktop/install/windows-install/)
 2.  Dubbelklik op Docker Desktop Installer.exe om de installatie te starten 
