@@ -16,21 +16,18 @@ Docker Hub is een cloudgebaseerde repository waar Docker-images worden gehost en
 
 ## Installatie-instructies voor verschillende besturingssystemen 
 ### Docker installeren op Windows
-1.  Download de installer van Docker Desktop voor [Windows](https://docs.docker.com/desktop/install/windows-install/)
-2.  Een installeer de installer van Docker Desktop.
-3.  Dubbelklik op Docker Desktop Installer.exe om de installatie te starten 
-4.  Volg de instructies van de installatiewizard en autoriseer de installatie indien nodig.
-4.  Selecteer dan close en start Docker Desktop vanuit het startmenu of bureaublad.
-
-
+1.  Download de Docker Desktop installer voor [Windows](https://docs.docker.com/desktop/install/windows-install/)
+2.  Dubbelklik op Docker Desktop Installer.exe om de installatie te starten 
+3.  Volg de instructies van de installatiewizard en autoriseer de installatie indien nodig.
+4.  Sluit de wizard af en start Docker Desktop vanuit het startmenu of bureaublad
 
 
 ### Docker installeren op macOS
-1. Download de installer van Docker Desktop voor [macOS](https://docs.docker.com/desktop/install/mac-install/)
+1. Download de Docker Desktop installer voor [macOS](https://docs.docker.com/desktop/install/mac-install/)
 2. Dubbelklik op Docker.dmg en sleep het Docker-pictogram naar de map "Applications".
 3. Start Docker door dubbel te klikken op Docker.app in de map "Applications".
 4. Accepteer de Docker Subscription Service Agreement om door te gaan.
-5. Kies welke instellingen: Aanbevolen instellingen of Geavanceerde instellingen
+5. Kies de gewenste instellingen (Aanbevolen of Geavanceerd) 
 6. Voltooi de installatie en voer je wachtwoord in als daarom wordt gevraagd.
 
 ### Docker installeren op Linux
@@ -45,8 +42,11 @@ https://docs.docker.com/
 ## Basiscommando's
 
 Start een nieuwe container vanuit een image:
-`docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
-voorbeeld: `docker run hello-world`
+ `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
+  Voorbeeld: 
+`docker run -d -p 80:80 docker/getting-started`
+
+
 
 docker build
 Bouwt een Docker-image vanuit een Dockerfile:
@@ -62,3 +62,5 @@ Geeft een lijst van actieve containers:
 `docker images`
 Geeft een lijst van alle lokaal beschikbare Docker-images:
 
+
+***
