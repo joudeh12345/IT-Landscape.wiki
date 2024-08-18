@@ -16,8 +16,59 @@ Een traditionele WYSIWYG-editor, die beschikbaar is via een plugin. Het biedt ee
 
 
 ## Opstart-instructies:
-Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
-Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
+1. Eerst zorg je ervoor dar Docker en Docker Compose geïnstalleerd zijn op je systeem  
+zo niet volg deze handleiding [Docker](https://github.com/joudeh12345/IT-Landscape/wiki/Docker).
+2.  Open een teksteditor ik gebruik VS Code en maak een folder genaamd Wordpress en in die folder maak je een bestand genaamd **docker-compose.yml** 
+3. Hier plak je dan de onderstaande code en slaag je het op
+```yaml
+version: '3.1'
+
+services:
+
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress:/var/www/html
+
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_RANDOM_ROOT_PASSWORD: '1'
+    volumes:
+      - db:/var/lib/mysql
+
+volumes:
+  wordpress:
+  db:
+```
+
+![image](https://github.com/user-attachments/assets/2cad34aa-de04-4fe6-b7ed-0a93152b5eb0)
+
+4.Open een terminal of command prompt en navigeer naar de map waar je het docker-compose.yml bestand hebt opgeslagen
+met behulp van het cd commando.
+
+5.Voer dan de volgende commando uit om de container te starten
+
+```bash
+docker-compose up -d
+```
+![image](https://github.com/user-attachments/assets/fae37eb8-bc27-46a6-ae1a-3fcef03fc005)
+6. Open een webbrowser en ga naar [ http://localhost:8080]( http://localhost:8080)  
+7. En je zult een installatiepagina van WordPress zien waar je je site kunt configureren.
+
+
  ## Jouw cv pagina:
 Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 Voeg screenshots toe waarbij je de stappen aantoont.
