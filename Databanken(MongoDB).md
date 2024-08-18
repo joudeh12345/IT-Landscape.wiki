@@ -3,7 +3,6 @@ MongoDB is een NoSQL-database die data opslaat in JSON-achtige documenten. De vo
 
 ## Opstart-instructies
 
-### Docker Compose 
 1. Eerst zorg je ervoor dar Docker en Docker Compose geïnstalleerd zijn op je systeem  
 zo niet volg deze handleiding [Docker](https://github.com/joudeh12345/IT-Landscape/wiki/Docker).
 2.  Open een teksteditor ik gebruik VS Code en maak een folder genaamd MongoDB en in die folder maak je een bestand genaamd **docker-compose.yml** 
