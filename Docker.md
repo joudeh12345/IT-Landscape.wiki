@@ -67,8 +67,15 @@ Een Dockerfile is een script met commando's voor het bouwen van een Docker image
 Het specificeert de basisimage, afhankelijkheden, applicatiecode, systeemconfiguraties en andere vereisten  
 om de applicatie in een container te draaien.
 
-* Voorbeeld Dockerfile  
+* Voorbeeld Dockerfile: 
 ![image](https://github.com/user-attachments/assets/9d11f89e-fe4c-4d16-869d-9b879891301f)
+
+
+## Docker Compose
+Docker Compose is een tool die is ontwikkeld om multi-container applicaties te definiëren en te delen. Je kunt met Compose YAML-bestanden creëren om de services te definiëren en met één commando alles opstarten of afbreken. Het grootste voordeel van het gebruik van Docker Compose is dat je de mogelijkheid hebt om de hele applicatiestack in één bestand vast te leggen, die je vervolgens in de hoofdmap van de projectrepository plaatst. Dit maakt het makkelijker voor anderen om bij te dragen aan je project. Nu hoeven ze enkel je repository te klonen en de Compose-applicatie op te starten
+
+* Voorbeeld:  
+![image](https://github.com/user-attachments/assets/6137b0cd-b97a-41b4-a15b-b215a28200e9)
 
 
 
