@@ -73,7 +73,16 @@ docker-compose up -d
 * [Stackoverflow](https://stackoverflow.com/questions/tagged/wordpress)
 
 
- ## Jouw cv pagina:
-Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
-Voeg screenshots toe waarbij je de stappen aantoont.
-Voeg ook een screenshot toe met het eindresultaat.
+ ## CV pagina:
+1. Log in op het WordPress Dashboard met de gegevens die je zojuist hebt aangemaakt.
+2. Ga in het dashboard naar "Pagina's" > "Nieuwe pagina toevoegen".
+3. Kies een thema
+4. Geef je pagina de titel CV
+5. Gebruik de Editor om secties toe te voegen zoals opleiding, vaardigheden, talenkennis enz...
+
+
+![image](https://github.com/user-attachments/assets/00eb8ef9-c333-41aa-8433-9d1bd8169f4a)
+![image](https://github.com/user-attachments/assets/18fad562-b6a3-48f6-a929-89890c0c7d59)
+
+6. Een als je tevreden bent met de resultaat druk je op Publish
+
