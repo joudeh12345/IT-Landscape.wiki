@@ -1,6 +1,6 @@
-# Docker-image automatisch pushen naar GitHub Packages publiceren
+# Docker-image automatisch pushen en publiceren naar GitHub Packages 
 1. Zorg ervoor dat in je GitHub repository en Docker-project is opgeslagen, inclusief een Dockerfile
-2. In je repository maak een map genaamd '.github/workflows/' en voeg der een nieuw bestand in genaamd 'publish-docker-image.yml'
+2. Maak in je repository een map genaamd '.github/workflows/' en voeg hierin een nieuw bestand toe genaamd 'publish-docker-image.yml'
 3. Een kopieer deze code een voeg het in de bestand die je net hebt gemaakt
 ```#
 name: Create and publish a Docker image
@@ -64,7 +64,7 @@ jobs:
       
 ```
 4. Commit en push de workflow naar je repository met behulp van deze commando's  
-`git add .github/workflows/docker-publish.yml`  
+`git add .github/workflows/publish-docker-image.yml`  
 `git commit -m "Add CI/CD workflow for publishing Docker image to GitHub Packages"`  
 `git push origin main`
 
