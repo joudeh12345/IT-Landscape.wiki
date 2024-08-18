@@ -67,7 +67,7 @@ Een Dockerfile is een script met commando's voor het bouwen van een Docker image
 Het specificeert de basisimage, afhankelijkheden, applicatiecode, systeemconfiguraties en andere vereisten  
 om de applicatie in een container te draaien.
 
-* Voorbeeld Dockerfile: 
+* Voorbeeld Dockerfile:   
 ![image](https://github.com/user-attachments/assets/9d11f89e-fe4c-4d16-869d-9b879891301f)
 
 
