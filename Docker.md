@@ -40,25 +40,25 @@ https://docs.docker.com/
 
 
 ## Basiscommando's
-
-Start een nieuwe container vanuit een image:
- `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
-  Voorbeeld: 
+### Docker run
+* Start een nieuwe container vanuit een image:  
+`docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
+* Voorbeeld:  
 `docker run -d -p 80:80 docker/getting-started`
 
 
 
-docker build
-Bouwt een Docker-image vanuit een Dockerfile:
-
-
+### Docker build
+* Bouwt een Docker-image vanuit een Dockerfile:  
 `docker build [OPTIONS] PATH | URL | -`
-voorbeeld: `docker build -t my-image .`
+* voorbeeld:  
+` docker build -t getting-started .`
 
-
+### Docker ps
+* Geeft een lijst van actieve containers:  
 `docker ps`
-Geeft een lijst van actieve containers:
 
+### Docker images
 `docker images`
 Geeft een lijst van alle lokaal beschikbare Docker-images:
 
