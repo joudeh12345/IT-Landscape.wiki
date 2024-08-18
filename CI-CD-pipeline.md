@@ -70,4 +70,5 @@ jobs:
 
 ## Bronnen voor hulp
 * [Git documentatie](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
+* [Github community](https://github.com/orgs/community/discussions/)
 
