@@ -51,7 +51,7 @@ https://docs.docker.com/
 ### Docker build
 * Bouwt een Docker-image vanuit een Dockerfile:  
 `docker build [OPTIONS] PATH | URL | -`
-* voorbeeld:  
+* Voorbeeld:  
 ` docker build -t getting-started .`
 
 ### Docker ps
@@ -59,8 +59,8 @@ https://docs.docker.com/
 `docker ps`
 
 ### Docker images
+* Geeft een lijst van alle lokaal beschikbare Docker-images:  
 `docker images`
-Geeft een lijst van alle lokaal beschikbare Docker-images:
 
 
 ***
