@@ -1,4 +1,4 @@
-# CMS
+# WordPress
 ##  Inleiding tot jouw gekozen CMS:
 Ik heb gekozen voor WordPress om dat het flexibel en de meest populaire blogsysteem is op het web.
 WordPress is een open-source content management systeem (CMS) dat voornamelijk wordt gebruikt voor het publiceren van blogs en websites. Het is gebaseerd op PHP en MySQL.Enkele bekende websites die WordPress gebruiken zijn The New Yorker,Sony Music en Vogue. 
