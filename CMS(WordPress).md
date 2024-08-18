@@ -1,5 +1,4 @@
 # WordPress
-##  Inleiding tot jouw gekozen CMS:
 Ik heb gekozen voor WordPress om dat het flexibel en de meest populaire blogsysteem is op het web.
 WordPress is een open-source content management systeem (CMS) dat voornamelijk wordt gebruikt voor het publiceren van blogs en websites. Het is gebaseerd op PHP en MySQL. 
 ### Editors
