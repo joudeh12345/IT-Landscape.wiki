@@ -16,9 +16,9 @@ Een traditionele WYSIWYG-editor, die beschikbaar is via een plugin. Het biedt ee
 
 
 ## Opstart-instructies:
-1. Eerst zorg je ervoor dar Docker en Docker Compose geïnstalleerd zijn op je systeem  
+1. Eerst zorg je ervoor dat Docker en Docker Compose geïnstalleerd zijn op je systeem  
 zo niet volg deze handleiding [Docker](https://github.com/joudeh12345/IT-Landscape/wiki/Docker).
-2.  Open een teksteditor ik gebruik VS Code en maak een folder genaamd Wordpress en in die folder maak je een bestand genaamd **docker-compose.yml** 
+2. Open een teksteditor (bijvoorbeeld VS Code) en maak een map genaamd 'WordPress' en in die map maak je een bestand genaamd **docker-compose.yml** 
 3. Hier plak je dan de onderstaande code en slaag je het op
 ```yaml
 version: '3.1'
@@ -84,5 +84,5 @@ docker-compose up -d
 ![image](https://github.com/user-attachments/assets/00eb8ef9-c333-41aa-8433-9d1bd8169f4a)
 ![image](https://github.com/user-attachments/assets/18fad562-b6a3-48f6-a929-89890c0c7d59)
 
-6. Een als je tevreden bent met de resultaat druk je op Publish
+6. Een als je tevreden bent met het resultaat druk je op Publish
 
