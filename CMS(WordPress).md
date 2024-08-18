@@ -66,7 +66,11 @@ docker-compose up -d
 ```
 ![image](https://github.com/user-attachments/assets/fae37eb8-bc27-46a6-ae1a-3fcef03fc005)
 6. Open een webbrowser en ga naar [ http://localhost:8080]( http://localhost:8080)  
-7. En je zult een installatiepagina van WordPress zien waar je je site kunt configureren.
+7. En je zult een installatiepagina van WordPress zien waar je je site kunt configureren.  
+## Bronnen voor hulp
+* [WordPress Codex](https://codex.wordpress.org/Main_Page)
+* [WordPress Support Forums](https://nl.wordpress.org/support/)  
+* [Stackoverflow](https://stackoverflow.com/questions/tagged/wordpress)
 
 
  ## Jouw cv pagina:
