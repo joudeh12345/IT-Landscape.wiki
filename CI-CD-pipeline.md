@@ -63,9 +63,11 @@ jobs:
           push-to-registry: true
       
 ```
-4. Commit en push de workflow naar je repository met behulp van deze commando's
-git add .github/workflows/docker-publish.yml
-git commit -m "Add CI/CD workflow for publishing Docker image to GitHub Packages"
-git push origin main
+4. Commit en push de workflow naar je repository met behulp van deze commando's  
+`git add .github/workflows/docker-publish.yml`  
+`git commit -m "Add CI/CD workflow for publishing Docker image to GitHub Packages"`  
+`git push origin main`
 
+## Bronnen voor hulp
+* [Git documentatie](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
 
