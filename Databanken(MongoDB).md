@@ -3,7 +3,7 @@ MongoDB is een NoSQL-database die data opslaat in JSON-achtige documenten. De vo
 
 ## Opstart-instructies
 
-1. Eerst zorg je ervoor dar Docker en Docker Compose geïnstalleerd zijn op je systeem  
+1. Eerst zorg je ervoor dat Docker en Docker Compose geïnstalleerd zijn op je systeem  
 zo niet volg deze handleiding [Docker](https://github.com/joudeh12345/IT-Landscape/wiki/Docker).
 2.  Open een teksteditor ik gebruik VS Code en maak een folder genaamd MongoDB en in die folder maak je een bestand genaamd **docker-compose.yml** 
 3. Hier plak je dan de onderstaande code en verander je de username en wachtwoord en slaag je het op
@@ -33,9 +33,9 @@ met behulp van het cd commando.
 docker-compose up -d
 ```
 ![image](https://github.com/user-attachments/assets/2a4ebea9-8a27-44a4-afbe-e024191509c5)
-6. Log in bij MongoDB Compass of installeer [MongoDB Compass](https://www.mongodb.com/try/download/atlas-kubernetes-operator) voor de juiste besturingssyteem.  
-7. Start MongoDb Compass op en klik op New Connection en druk dan op "Advanced Connection Options"  
-8. Voer dan bij Authentication jouw username en passwoord die je in 'docker-compose.yml' hebt gezet    
+6. Log in bij MongoDB Compass of installeer [MongoDB Compass](https://www.mongodb.com/try/download/atlas-kubernetes-operator) voor het juiste besturingssysteem.  
+7. Start MongoDb Compass op en klik op New Connection en druk vervolgens op "Advanced Connection Options"  
+8. Vul dan bij Authentication jouw gebruikersnaam en het wachtwoord  die je in  het 'docker-compose.yml' bestand hebt ingesteld  
 ![image](https://github.com/user-attachments/assets/6a0d7b21-0e9c-458d-b23e-2e131ed11305)
 
 ## Bronnen voor hulp
