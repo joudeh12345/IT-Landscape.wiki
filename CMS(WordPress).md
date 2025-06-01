@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/d55f9cca-09d8-4cfa-957c-dcf782c14454)
+
 # WordPress
 Ik heb gekozen voor WordPress om dat het flexibel en de meest populaire blogsysteem is op het web.
 WordPress is een open-source content management systeem (CMS) dat voornamelijk wordt gebruikt voor het publiceren van blogs en websites. Het is gebaseerd op PHP en MySQL. 
@@ -6,7 +9,7 @@ WordPress is een open-source content management systeem (CMS) dat voornamelijk w
 Is de standaard blok-editor van WordPress die een moderne benadering biedt voor het bouwen van pagina's en berichten. Deze editor gebruikt een systeem van blokken—zoals paragrafen, afbeeldingen, en knoppen voor complexe layouts samen te stellen zonder diepgaande kennis van HTML of CSS.
 * Classic Editor
 Een traditionele WYSIWYG-editor, die beschikbaar is via een plugin. Het biedt een eenvoudige tekstverwerker interface waar gebruikers direct HTML en shortcodes kunnen toevoegen, ideaal voor diegenen die de voorkeur geven aan een meer standaard manier van werken.
-![image](https://github.com/user-attachments/assets/6efe07aa-0205-4c59-acd1-7d4062c52cf1)
+
 
 
 ## Enkele bekende websites die WordPress gebruiken:
