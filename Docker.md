@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/18837778-a691-4dbb-b455-f8f848c84203)
+
 # Inleiding tot Docker
 Docker is een platform voor het ontwikkelen, verzenden en uitvoeren van applicaties binnen containers. Containers zijn lichtgewicht en draagbare virtuele omgevingen die alles bevatten wat een applicatie nodig heeft om te kunnen draaien, inclusief de benodigde code, runtime, bibliotheken, enzovoort. Docker biedt een eenvoudige manier om applicaties  in te pakken, waardoor ze consistent kunnen worden uitgevoerd op verschillende omgevingen, zoals ontwikkelingsmachines, testomgevingen en productieservers. Waarom gebruiken we docker? Docker wordt gebruikt omdat het helpt om applicaties overal hetzelfde te laten draaien, van de ontwikkelomgeving tot productie. Het is sneller en efficiënter dan virtuele machines en maakt het makkelijk om meerdere applicaties naast elkaar te draaien zonder problemen. Daarnaast kun je applicaties makkelijk schalen en beheren, wat het ideaal maakt voor moderne softwareontwikkeling.
 
