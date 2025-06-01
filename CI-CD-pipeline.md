@@ -1,7 +1,7 @@
-# Docker-image automatisch pushen en publiceren naar GitHub Packages 
-1. Zorg ervoor dat in je GitHub repository en Docker-project is opgeslagen, inclusief een Dockerfile
+# Opzetten van een CI/CD pipeline 
+1. Zorg ervoor dat je Docker-project is opgeslagen in je GitHub repository, inclusief een Dockerfile.
 2. Maak in je repository een map genaamd '.github/workflows/' en voeg hierin een nieuw bestand toe genaamd 'publish-docker-image.yml'
-3. Een kopieer deze code een voeg het in het bestand die je net hebt gemaakt
+3. Kopieer onderstaande code een plak die het bestand die je net hebt gemaakt:
 ```#
 name: Create and publish a Docker image
 
@@ -67,6 +67,17 @@ jobs:
 `git add .github/workflows/publish-docker-image.yml`  
 `git commit -m "Add CI/CD workflow for publishing Docker image to GitHub Packages"`  
 `git push origin main`
+
+# Wat is CI/CD?
+CI/CD staat voor **Continuous Integration** en **Continuous Deployment**. Het is een manier van werken waarbij nieuwe code automatisch getest en online gezet wordt zodra je iets pusht naar de repository.
+
+## Voordelen van CI/CD:
+- Volledige automatisering  
+- Snelle feedback  
+- Hoge betrouwbaarheid  
+- Snellere releases  
+- Hogere kwaliteit  
+- Flexibiliteit
 
 ## Bronnen voor hulp
 * [Git documentatie](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages)
